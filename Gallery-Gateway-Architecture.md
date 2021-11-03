@@ -1,5 +1,5 @@
 # Backend
-The backend is organized by functionality/responsibility. All database code is in 1 directory, all GraphQL is 1 directory (furthmore, all mutations, queries, and types have their own directories).
+The backend is organized by functionality/responsibility. All database code is in 1 directory, all GraphQL is 1 directory (furthermore, all mutations, queries, and types have their own directories).
 
 An *object* is anything stored in the database or accessible via GraphQL. *E.g.: User, Entry, Show*
 ## /db
